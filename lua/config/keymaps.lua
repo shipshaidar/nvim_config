@@ -57,3 +57,8 @@ vim.keymap.set("n", "<C-k>", "<C-w><C-k>", { desc = "Move focus to the upper win
 vim.keymap.set("n", "<leader>cc", ":cclose<CR>", { desc = " " })
 vim.keymap.set("n", "<localleader>pr", ":!python %<CR>", { desc = " " })
 vim.keymap.set("n", "<localleader>pir", ":!python -i %<CR>", { desc = " " })
+
+vim.keymap.set("n", "<localleader>cb", ":bdelete<CR>", { silent = true }, { desc = " " })
+
+vim.keymap.set("n", "<localleader>bn", ":bnext<CR>", { silent = true }, { desc = " " })
+vim.keymap.set("n", "<localleader>bp", ":bprevious<CR>", { silent = true }, { desc = " " })

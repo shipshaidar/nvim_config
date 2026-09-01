@@ -52,6 +52,9 @@ return {
 			Number = { fg = "#f0f0f0" },
 			PreProc = { fg = "#f0f0f0" },
 			Comment = { fg = "#f0f0f0" },
+			Identifier = { fg = "#f0f0f0" },
+			Structure = { fg = "#f0f0f0" },
+			Special = { fg = "#f0f0f0" },
 
 			pythonBuiltin = { fg = "#fefe22" },
 			pythonOperator = { fg = "#fefe22" },
